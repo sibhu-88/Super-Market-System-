@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prerequisites
 *.d
 
@@ -39,3 +40,9 @@
 
 # debug information files
 *.dwo
+=======
+build/
+*.o
+*.exe
+.DS_Store
+>>>>>>> 9c1fddc (Initial commit)
